@@ -1,10 +1,10 @@
-# ⚡ Swift Slot: AI Smart Parking System
+# Swift Slot: AI Smart Parking System
 
 An AI-powered smart parking system using YOLOv8, OpenCV, and Flask to provide real-time slot detection and navigation.
 
 ---
 
-## 🚀 Core Features
+## Core Features
 * **Real-time Object Detection**: Uses a custom-trained YOLOv8 model to detect free (`free`) and occupied (`car`) spots.
 * **Live Video Streaming**: The Flask backend (`api_server.py`) streams the processed video feed directly to the web dashboard.
 * **Dynamic Dashboard**: The frontend (`features.html`) polls a JSON API (`/api/status`) to display real-time counts.
@@ -13,14 +13,14 @@ An AI-powered smart parking system using YOLOv8, OpenCV, and Flask to provide re
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 * **Backend**: Python, Flask, Flask-CORS
 * **AI/CV**: Ultralytics YOLOv8, OpenCV
 * **Frontend**: HTML5, Tailwind CSS, Vanilla JavaScript
 
 ---
 
-## 📦 Installation & Setup
+## Installation & Setup
 
 1.  **Clone the repository:**
     ```bash
@@ -46,7 +46,7 @@ An AI-powered smart parking system using YOLOv8, OpenCV, and Flask to provide re
 
 ---
 
-## ⚙️ Configuration (Important!)
+## Configuration (Important!)
 
 Before running the server, you **must** configure the entry points for your video feeds.
 
@@ -64,7 +64,7 @@ Before running the server, you **must** configure the entry points for your vide
 
 ---
 
-## ▶️ How to Run
+## How to Run
 
 1.  **Start the Flask server:**
     ```bash
